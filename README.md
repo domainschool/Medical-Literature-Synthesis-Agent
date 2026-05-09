@@ -11,7 +11,7 @@
 
 ## 📸 Product Preview
 
-![Dashboard Overview](https://placehold.co/1200x600/0b1120/ffffff?text=Medical+Synthesis+Dashboard+Preview)
+![Dashboard Overview](./public/dashboard-preview.png)
 *The Agentic UI featuring real-time "Thought Trace" and Clinical Evidence Synthesis.*
 
 ---
