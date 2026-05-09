@@ -1,0 +1,70 @@
+This primer is designed to bridge the gap between high-level medical strategy and rapid AI prototyping. Before the first line of "vibe code" is written, it is essential to understand the "why" behind the "what."
+
+---
+
+## I. The Strategic Context: Evidence-Based Medicine (EBM)
+
+In the pharmaceutical and clinical world, **Evidence-Based Medicine** is the gold standard. It is the conscientious, explicit, and judicious use of current best evidence in making decisions about the care of individual patients.
+
+### The Problem: The "Information Blizzard"
+
+Medical Affairs and R&D teams are drowning in data. With over 1 million papers added to PubMed annually, a scientist or Medical Science Liaison (MSL) cannot realistically maintain a real-time pulse on every breakthrough. This creates a "Knowledge Gap" where life-saving data exists but isn't yet applied.
+
+### The Solution: The Synthesis Agent
+
+The goal of this agent is not to replace the scientist, but to provide **Augmented Intelligence**. It acts as a high-speed filter that transforms "Unstructured Text" (Scientific Papers) into "Structured Insights" (Takeaways, Interactions, and Efficacy).
+
+---
+
+## II. The Technical Architecture (Vibe Coding Framework)
+
+When building this with AI-assisted tools, we focus on three core layers:
+
+### 1. Data Acquisition (The PMC API)
+
+We utilize the **Europe PMC API** because it provides comprehensive access to life science literature.
+
+* **The Logic:** Your code will send a query string (e.g., "mRNA oncology") to the API endpoint.
+* **The Payload:** The API returns a JSON object containing the `title`, `abstractText`, and `authorString`.
+
+### 2. The Synthesis Engine (The LLM)
+
+This is where the "vibe" becomes "value." The LLM doesn't just summarize; it **extracts**.
+
+* **Extraction Targets:** You must instruct the model to look specifically for **Drug Interactions** and **Efficacy Results**. In the medical world, a general summary is useless—specific outcomes are everything.
+
+### 3. The User Experience (The "Agentic" UI)
+
+To move from a static "App" to a dynamic "Agent," we implement the **Thought Trace**.
+
+* **Why it matters:** High-level stakeholders (Directors of R&D, VPs of Medical Affairs) are often skeptical of "black box" AI.
+* **The Trace:** By showing status updates like *"Querying Europe PMC..."* or *"Cross-referencing Efficacy Data..."*, you build **trust through transparency**. It proves the AI is following a logical, expert-validated process.
+
+---
+
+## III. Detailed Breakdown for Slide Development
+
+| Slide Topic | Key Messaging |
+| --- | --- |
+| **The Value Proposition** | Reducing "Time-to-Insight" for Medical Affairs. Moving from 4 hours of reading to 4 minutes of synthesized review. |
+| **Industry Logic** | Focus on **Safety (Interactions)** and **Innovation (Efficacy)**. These are the two pillars of R&D. |
+| **The Data Flow** | Input Topic -> API Call -> Abstract Extraction -> LLM Synthesis -> Structured Output. |
+| **Agentic Transparency** | Use the "Thought Trace" to show the "Mental Model" of the AI. Crucial for regulatory and compliance-heavy industries. |
+
+---
+
+## IV. The Strategic Imperative: The Power of Domain Knowledge
+
+As you prepare to "vibe code" this agent, remember this: **Code is becoming a commodity, but Domain Knowledge is becoming a currency.**
+
+In the era of AI, anyone can generate a Python script to call an API. However, a "Tech Professional" who understands *why* an MSL needs to see "Efficacy Results" vs. "Methodology" is ten times more valuable than a developer who just writes syntax.
+
+### Why Tech Professionals Must Master the Domain:
+
+* **Precision Prompting:** You cannot prompt an AI to find "Drug Interactions" effectively if you don't understand what a contraindication is.
+* **Relevance Filtering:** Domain knowledge allows you to tell the AI which 5 papers matter and which 45 are noise.
+* **Stakeholder Trust:** When you speak the language of the business (e.g., "Phase 3 results," "Adverse events"), you cease being a "vendor" and start being a "partner."
+
+**The future belongs to the "T-Shaped" professional:** Deep technical execution powered by an even deeper understanding of the industry's problems.
+
+How would you like to structure the initial "Thought Trace" steps for the prototype to best reflect the medical research process?
