@@ -163,7 +163,7 @@ function App() {
       {/* Main Content Area */}
       {currentView === 'about' ? (
         <main className="flex-1 overflow-y-auto h-full relative min-w-0">
-          <About />
+          <About onClose={() => setCurrentView('dashboard')} />
         </main>
       ) : currentView === 'prompts' ? (
         <main className="flex-1 overflow-y-auto h-full relative min-w-0">
